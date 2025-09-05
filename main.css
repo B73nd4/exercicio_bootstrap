@@ -1,0 +1,68 @@
+body {
+    background-image: url(https://texturelabs.org/wp-content/uploads/Texturelabs_Paper_151S.jpg);
+    background-repeat: no-repeat;
+    font-family: 'Momt', monospace;
+    font-weight: bold;
+    color: black;
+    cursor: default;
+    background-attachment:fixed;
+}
+
+
+.pulse {
+animation: pulse 1s infinite;
+    display: inline-block;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1.2); 
+    color: black;}
+    50% { transform: scale(1); 
+    color: rgba(17, 17, 17, 0.822);}
+}
+
+ul {
+    padding-left: 1.2rem;
+    list-style-position: outside;
+    color: black;
+}
+
+
+.row {
+    color: rgba(0, 0, 0, 0.822);
+    font-family: "Special Elite", system-ui;
+}
+
+.pd {
+    padding-left: 4em;
+}
+
+@font-face {
+    font-family: 'Momt';
+    src: url('/font/Mom«t___.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+.corta-1 {
+    width: 200px;
+    height: auto;
+}
+
+.corta {
+    width: 270px;
+    height: 270px;
+    object-fit: cover;
+    object-position: 165% 0;
+}
+
+h6 {
+    font-size: 17px;
+}
+
+.border-end,
+.border-start {
+    border-color: rgba(48, 24, 24, 0.212) !important;
+}
+
+
